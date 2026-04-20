@@ -11,4 +11,5 @@ This codebase demonstrates that you can distill the LLM output into a much small
 even a classical bag of words model, and achieve good enough accuracy.
 
 In this case, we also demonstrate an active learning strategy to be efficient in selecting
-new training examples. The LLM is used as an oracle.
+new training examples. At each iteration, we use uncertainty sampling to choose new datapoints to label.
+The LLM is used as an oracle.
